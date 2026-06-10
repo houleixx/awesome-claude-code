@@ -29,3 +29,6 @@ Claude: Just hit me up on Telegram, I'll sort it out.
 Him: I don't have Telegram...
 
 Claude: ... This does not bode well.
+
+
+- [ccglass](https://github.com/jianshuo/ccglass) - Local reverse proxy to see what your coding agent sends to the LLM (Claude Code, Codex, DeepSeek, Kimi, etc.). Token / cost / cache tracking, turn-to-turn diff, 16+ providers.
